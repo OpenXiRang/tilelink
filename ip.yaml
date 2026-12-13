@@ -2,6 +2,7 @@ name: tilelink
 version: 0.1.0
 spec: '2.0'
 kind: library
+layer: L3a
 lang:
 - bsv
 - bh
@@ -12,8 +13,6 @@ identity:
     TL-UL and TL-UH slave pins.
   category: infrastructure
   maturity: formal
-deps:
-  xrabi: ^0.1
 params:
   aw:
     type: choice
@@ -32,3 +31,5 @@ test:
   noarea:
   - aw
   - dw
+deps:
+  xrabi: ^0.1
